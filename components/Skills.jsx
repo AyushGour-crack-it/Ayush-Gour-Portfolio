@@ -84,7 +84,7 @@ const Skills = () => {
 
   return (
     <section className="w-full bg-gray-50 dark:bg-gray-950 px-6 py-16 flex flex-col items-center">
-      <h2 className="text-4xl sm:text-5xl font-extrabold text-gray-900 dark:text-gray-100 mb-10 sm:mb-12">
+      <h2 className="font-poppins text-4xl sm:text-5xl font-extrabold text-gray-900 dark:text-gray-100 mb-10 sm:mb-12">
         My Skills
       </h2>
 
@@ -94,10 +94,10 @@ const Skills = () => {
             key={idx}
             className="bg-white dark:bg-gray-800 rounded-xl p-6 shadow-lg hover:shadow-xl transition-shadow duration-300"
           >
-            <h3 className="text-xl sm:text-2xl font-semibold text-gray-900 dark:text-gray-100 mb-6 text-center">
+            <h3 className="font-poppins text-xl sm:text-2xl font-semibold text-gray-900 dark:text-gray-100 mb-6 text-center">
               {category.category}
             </h3>
-            <div className="flex flex-col gap-4">
+            <div className="font-roboto flex flex-col gap-4">
               {category.items.map((skill, index) => (
                 <SkillBar
                   key={index}

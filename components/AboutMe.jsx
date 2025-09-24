@@ -24,7 +24,7 @@ const AboutMe = () => {
   return (
     <section className="w-full bg-gray-50 dark:bg-gray-950 px-6 py-16 flex flex-col items-center">
       {/* Section Title */}
-      <h2 className="text-4xl sm:text-5xl font-extrabold text-gray-900 dark:text-gray-100 mb-10 sm:mb-12">
+      <h2 className=" font-poppins text-4xl sm:text-5xl font-extrabold text-gray-900 dark:text-gray-100 mb-10 sm:mb-12">
         About Me
       </h2>
 
@@ -39,13 +39,13 @@ const AboutMe = () => {
 
         {/* Intro Text */}
         <div className="text-center md:text-left max-w-2xl">
-          <h3 className="text-2xl font-bold text-gray-900 dark:text-gray-100 mb-4">
+          <h3 className=" font-poppins text-2xl font-bold text-gray-900 dark:text-gray-100 mb-4">
             Hi, I'm Ayush!
           </h3>
-          <p className="text-gray-700 dark:text-gray-300 mb-4">
+          <p className=" font-roboto text-gray-700 dark:text-gray-300 mb-4">
             I'm a Full-Stack Developer passionate about creating modern, elegant web applications. I enjoy solving complex problems and turning ideas into reality with code.
           </p>
-          <p className="text-gray-700 dark:text-gray-300">
+          <p className=" font-roboto text-gray-700 dark:text-gray-300">
             In my free time, I love learning new technologies, exploring design trends, and improving my skills in both development and design.
           </p>
         </div>
@@ -63,8 +63,8 @@ const AboutMe = () => {
                 <span key={idx}>{icon}</span>
               ))}
             </div>
-            <h4 className="text-lg sm:text-xl font-semibold text-gray-900 dark:text-gray-100 mb-2">{skill.title}</h4>
-            <p className="text-gray-700 dark:text-gray-300 text-sm sm:text-base">{skill.description}</p>
+            <h4 className="font-poppins text-lg sm:text-xl font-semibold text-gray-900 dark:text-gray-100 mb-2">{skill.title}</h4>
+            <p className="font-roboto text-gray-700 dark:text-gray-300 text-sm sm:text-base">{skill.description}</p>
           </div>
         ))}
       </div>

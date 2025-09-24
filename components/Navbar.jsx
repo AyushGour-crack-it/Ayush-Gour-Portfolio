@@ -29,6 +29,7 @@ const Navbar = () => {
     visible: {
       opacity: 1,
       transition: {
+        duration:3,
         delayChildren: 1, // wait 1s before starting
         staggerChildren: 0.2, // gap between each item animation
       },
@@ -51,10 +52,10 @@ const Navbar = () => {
       >
         {/* Logo */}
         <motion.div
-          variants={item}
-          className="text-3xl font-serif font-bold text-emerald-600 dark:text-emerald-400 cursor-pointer"
+          variants={container}
+          className="font-logo2 text-3xl font-bold text-emerald-600 dark:text-emerald-400"
         >
-          Ayush
+          Ayush<span className="animate-pulse">.</span>
         </motion.div>
 
         {/* Desktop Menu */}
@@ -66,7 +67,7 @@ const Navbar = () => {
                 smooth={true}
                 duration={600}
                 offset={-70}
-                className="px-5 py-2 rounded-full bg-emerald-50 dark:bg-gray-800 text-emerald-700 dark:text-emerald-300 hover:bg-emerald-200 dark:hover:bg-emerald-700 cursor-pointer font-medium transition-all duration-300 shadow-sm"
+                className="font-poppins px-5 py-2 rounded-full bg-emerald-50 dark:bg-gray-800 text-emerald-700 dark:text-emerald-300 hover:bg-emerald-200 dark:hover:bg-emerald-700 cursor-pointer font-medium transition-all duration-300 shadow-sm"
               >
                 {itemObj.name}
               </Link>

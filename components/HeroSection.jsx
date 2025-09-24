@@ -15,28 +15,28 @@ const Hero = () => {
           alt="Ayush Gour"
           className="w-32 h-32 md:w-40 md:h-40 rounded-full object-cover border-4 border-emerald-500 dark:border-emerald-400 shadow-lg"
         />
-        <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl text-gray-900 dark:text-gray-100 font-extrabold">
+        <h1 className="font-logo2 text-4xl sm:text-5xl md:text-6xl lg:text-7xl text-gray-900 dark:text-gray-100 font-extrabold">
           Ayush Gour
         </h1>
       </div>
 
       {/* Tagline */}
-      <p className="text-lg sm:text-xl md:text-2xl text-gray-700 dark:text-gray-300 mb-10 max-w-2xl animate-fadeIn delay-200">
-        A professional <span className="text-emerald-600 dark:text-emerald-400 font-semibold">Full-Stack Developer</span> building modern and elegant web experiences.
+      <p className=" font-roboto text-lg sm:text-xl md:text-2xl text-gray-700 dark:text-gray-300 mb-10 max-w-2xl animate-fadeIn delay-200">
+        A professional <span className=" font-poppins text-emerald-600 dark:text-emerald-400 font-semibold">Full-Stack Developer</span> building modern and elegant web experiences.
       </p>
 
       {/* Call-to-action Buttons */}
       <div className="flex flex-col sm:flex-row gap-4 mb-8 animate-fadeIn delay-300">
         <a
           href="#contact"
-          className="px-6 py-3 bg-gradient-to-r from-emerald-500 to-teal-500 text-white font-semibold rounded-full shadow-lg hover:scale-105 transition-transform duration-300"
+          className="font-poppins px-6 py-3 bg-gradient-to-r from-emerald-500 to-teal-500 text-white font-semibold rounded-full shadow-lg hover:scale-105 transition-transform duration-300"
         >
           Contact Me
         </a>
         <a
           href={resumePDF}
           download="AyushGour_Resume.pdf"
-          className="flex justify-center items-center gap-2 px-6 py-3 bg-gray-200 dark:bg-gray-700 text-gray-900 dark:text-gray-100 font-semibold rounded-full shadow-lg hover:scale-105 hover:bg-gray-300 dark:hover:bg-gray-600 transition-all duration-300"
+          className="font-poppins flex justify-center items-center gap-2 px-6 py-3 bg-gray-200 dark:bg-gray-700 text-gray-900 dark:text-gray-100 font-semibold rounded-full shadow-lg hover:scale-105 hover:bg-gray-300 dark:hover:bg-gray-600 transition-all duration-300"
         >
           Download Resume <MdOutlineFileDownload />
         </a>

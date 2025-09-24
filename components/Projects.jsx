@@ -34,7 +34,7 @@ const projects = [
 const Projects = () => {
   return (
     <section className="w-full bg-gray-50 dark:bg-gray-950 px-6 py-16 flex flex-col items-center">
-      <h2 className="text-4xl sm:text-5xl font-extrabold text-gray-900 dark:text-gray-100 mb-12">
+      <h2 className="font-poppins text-4xl sm:text-5xl font-extrabold text-gray-900 dark:text-gray-100 mb-12">
         My Projects
       </h2>
 
@@ -55,10 +55,10 @@ const Projects = () => {
 
             {/* Content */}
             <div className="p-6 flex flex-col flex-grow">
-              <h3 className="text-2xl font-semibold text-gray-900 dark:text-gray-100 mb-2 transition-colors duration-300 group-hover:text-emerald-500">
+              <h3 className="font-poppins text-2xl font-semibold text-gray-900 dark:text-gray-100 mb-2 transition-colors duration-300 group-hover:text-emerald-500">
                 {project.name}
               </h3>
-              <p className="text-gray-700 dark:text-gray-300 flex-grow">{project.description}</p>
+              <p className="font-roboto text-gray-700 dark:text-gray-300 flex-grow">{project.description}</p>
 
               {/* Buttons */}
               <div className="mt-4 flex gap-3">
@@ -67,7 +67,7 @@ const Projects = () => {
                     href={project.demoLink}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="px-4 py-2 bg-emerald-500 hover:bg-emerald-600 text-white rounded-lg text-sm flex items-center gap-2 transition-all duration-300"
+                    className="font-poppins px-4 py-2 bg-emerald-500 hover:bg-emerald-600 text-white rounded-lg text-sm flex items-center gap-2 transition-all duration-300"
                   >
                     Demo <FaExternalLinkAlt />
                   </a>
@@ -77,7 +77,7 @@ const Projects = () => {
                     href={project.githubLink}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="px-4 py-2 bg-gray-200 dark:bg-gray-700 hover:bg-gray-300 dark:hover:bg-gray-600 text-gray-900 dark:text-gray-100 rounded-lg text-sm flex items-center gap-2 transition-all duration-300"
+                    className="font-poppins px-4 py-2 bg-gray-200 dark:bg-gray-700 hover:bg-gray-300 dark:hover:bg-gray-600 text-gray-900 dark:text-gray-100 rounded-lg text-sm flex items-center gap-2 transition-all duration-300"
                   >
                     Code <FaGithub />
                   </a>

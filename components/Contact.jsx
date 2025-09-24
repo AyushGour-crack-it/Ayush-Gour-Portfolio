@@ -31,7 +31,7 @@ const Contact = () => {
 
   return (
     <section className="w-full bg-gray-50 dark:bg-gray-950 px-6 py-16 flex flex-col items-center">
-      <h2 className="text-4xl sm:text-5xl font-extrabold text-gray-900 dark:text-gray-100 mb-12">
+      <h2 className="font-poppins text-4xl sm:text-5xl font-extrabold text-gray-900 dark:text-gray-100 mb-12">
         Connect with Me
       </h2>
 
@@ -55,14 +55,14 @@ const Contact = () => {
             name="name"
             placeholder="Your Name"
             required
-            className="p-2 sm:p-3 rounded-lg border border-gray-300 dark:border-gray-600 focus:outline-none focus:ring-2 focus:ring-emerald-500 dark:bg-gray-700 dark:text-gray-100 transition-all duration-300"
+            className="p-2 font-roboto sm:p-3 rounded-lg border border-gray-300 dark:border-gray-600 focus:outline-none focus:ring-2 focus:ring-emerald-500 dark:bg-gray-700 dark:text-gray-100 transition-all duration-300"
           />
           <input
             type="email"
             name="email"
             placeholder="Your Email"
             required
-            className="p-2 sm:p-3 rounded-lg border border-gray-300 dark:border-gray-600 focus:outline-none focus:ring-2 focus:ring-emerald-500 dark:bg-gray-700 dark:text-gray-100 transition-all duration-300"
+            className="p-2 font-roboto sm:p-3 rounded-lg border border-gray-300 dark:border-gray-600 focus:outline-none focus:ring-2 focus:ring-emerald-500 dark:bg-gray-700 dark:text-gray-100 transition-all duration-300"
           />
         </motion.div>
 
@@ -77,19 +77,19 @@ const Contact = () => {
             type="text"
             name="subject"
             placeholder="Subject (optional)"
-            className="p-2 sm:p-3 rounded-lg border border-gray-300 dark:border-gray-600 focus:outline-none focus:ring-2 focus:ring-emerald-500 dark:bg-gray-700 dark:text-gray-100 transition-all duration-300"
+            className="p-2 font-roboto sm:p-3 rounded-lg border border-gray-300 dark:border-gray-600 focus:outline-none focus:ring-2 focus:ring-emerald-500 dark:bg-gray-700 dark:text-gray-100 transition-all duration-300"
           />
           <textarea
             name="message"
             placeholder="Your Message"
             required
-            className="p-3 rounded-lg border border-gray-300 dark:border-gray-600 focus:outline-none focus:ring-2 focus:ring-emerald-500 dark:bg-gray-700 dark:text-gray-100 resize-none h-32 transition-all duration-300"
+            className="p-3 font-roboto rounded-lg border border-gray-300 dark:border-gray-600 focus:outline-none focus:ring-2 focus:ring-emerald-500 dark:bg-gray-700 dark:text-gray-100 resize-none h-32 transition-all duration-300"
           ></textarea>
           <motion.button
             type="submit"
             whileHover={{ scale: 1.05 }}
             whileTap={{ scale: 0.95 }}
-            className="flex justify-center items-center gap-2 px-6 py-3 sm:py-3 bg-emerald-500 hover:bg-emerald-600 text-white rounded-lg font-semibold transition-all duration-300 self-start cursor-pointer"
+            className="font-poppins flex justify-center items-center gap-2 px-6 py-3 sm:py-3 bg-emerald-500 hover:bg-emerald-600 text-white rounded-lg font-semibold transition-all duration-300 self-start cursor-pointer"
           >
             Send Message
             <IoIosSend />
